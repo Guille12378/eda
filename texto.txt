@@ -1,0 +1,4 @@
+Estructuras de datos y algoritmos.
+Una lista es una estructura de datos lineal.
+Un diccionario es una estructura de datos no lineal.
+Datos, datos y mas datos... ¡fin del texto!
